@@ -13,6 +13,8 @@
 |---|---|---|---|
 | [Open simulator](https://prathistgowda.github.io/xdm-ingestion-contract-validator/) | [GitHub](https://github.com/prathistgowda/xdm-ingestion-contract-validator) | 13 tests · `npm test` | [Architecture](docs/architecture.md) · [Scenarios](docs/scenarios.md) · [Learning notes](docs/learning-notes.md) |
 
+![XDM Ingestion Contract Validator social preview](assets/social-preview.jpg)
+
 ## What it proves
 
 - Schema-class, identityMap, timestamp, eventType, and duplicate `_id` contracts
