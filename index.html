@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>XDM Ingestion Contract Validator</title>
+  <meta name="description" content="Interactive synthetic validator for Adobe Experience Platform XDM ingestion contracts: schema class, identityMap, timestamp, consent, DULE governance, datastream mapping, AJO trigger readiness, and CJA reporting readiness." />
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Adobe Experience Platform · XDM data contracts</p>
+      <h1>XDM Ingestion Contract Validator</h1>
+      <p class="lede">The payload parsed. That does not mean the profile attached, AJO triggered, consent held, or CJA counted it once. Validate the contract before ingestion — field by field.</p>
+      <p class="note">Synthetic educational validator — not an Adobe official validator. No Adobe org, customer data, or client code is used. Verify schema, namespaces, consent, governance, and ingestion behavior against current Experience League documentation.</p>
+      <p class="note"><a href="https://github.com/prathistgowda/xdm-ingestion-contract-validator">GitHub repository</a> · <a href="README.md">README</a> · Companions: <a href="https://prathistgowda.github.io/ajo-journey-failure-simulator/">AJO Journey Failure Simulator</a> · <a href="https://prathistgowda.github.io/identity-graph-breakpoint-simulator/">Identity Graph Breakpoint Simulator</a></p>
+    </div>
+    <aside class="score-card" aria-live="polite">
+      <span>Contract score</span><strong id="score">–</strong>
+      <div class="score-bar"><i id="scoreBar"></i></div><p id="verdict">Loading…</p>
+    </aside>
+  </header>
+  <main>
+    <section class="panel"><div class="panel-head"><h2>Sample payloads</h2><p id="presetDescription"></p></div><div id="presetButtons" class="preset-grid"></div></section>
+    <div class="layout">
+      <section class="panel controls">
+        <h2>Contract controls</h2>
+        <form id="controls">
+          <fieldset><legend>Schema + ingestion</legend>
+            <label class="select-label">Schema class <select name="schemaClass"><option value="experience-event">ExperienceEvent</option><option value="profile">Individual Profile</option></select></label>
+            <label class="select-label">Ingestion mode <select name="ingestionMode"><option value="streaming">Streaming</option><option value="batch">Batch / source connector</option><option value="datastream">Datastream / Web SDK</option></select></label>
+            <label><input type="checkbox" name="profileEnabled" /> Dataset profile-enabled (assumption)</label>
+            <label><input type="checkbox" name="identityRequired" /> Identity required</label>
+            <label><input type="checkbox" name="consentRequired" /> Consent required</label>
+            <label><input type="checkbox" name="governanceLabelsApplied" /> DULE/governance labels applied</label>
+          </fieldset>
+          <fieldset><legend>Strictness</legend>
+            <label><input type="checkbox" name="strictMode" /> Strict mode (medium → high)</label>
+            <label><input type="checkbox" name="allowUnknownFields" /> Allow unknown top-level fields</label>
+            <label class="number-label">Future timestamp tolerance (min) <input type="number" name="timestampToleranceMinutes" min="0" max="10080" step="1" /></label>
+          </fieldset>
+          <div class="actions">
+            <button type="button" id="copyReport">Copy evidence report</button>
+            <button type="button" id="downloadJson" class="secondary">Download JSON</button>
+            <button type="button" id="formatJson" class="secondary">Format payload</button>
+            <button type="button" id="applyNormalized" class="secondary">Apply normalized</button>
+          </div>
+          <p id="copyStatus" class="copy-status" aria-live="polite"></p>
+        </form>
+        <h2>Payload editor</h2>
+        <p class="note">Paste synthetic JSON only. Never paste real customer/client payloads into a public demo.</p>
+        <textarea id="payload" spellcheck="false" aria-label="XDM payload JSON"></textarea>
+        <p id="parseStatus" class="copy-status" aria-live="polite"></p>
+      </section>
+      <div class="results">
+        <section class="panel"><h2>Readiness</h2><div id="metrics" class="metrics"></div></section>
+        <section class="panel"><h2>Field-by-field findings</h2><div id="findings"></div></section>
+        <section class="panel"><h2>Normalized payload suggestion</h2><p class="note">Safe mechanical fixes only. Consent, identity meaning, timezone origin, and PII removal require source confirmation.</p><div id="normalizedNotes"></div><pre id="normalized"></pre></section>
+        <section class="panel"><h2>Evidence table</h2><div class="table-wrap"><table><thead><tr><th>Method</th><th>Proves</th><th>Misses</th><th>Status</th></tr></thead><tbody id="evidence"></tbody></table></div></section>
+      </div>
+    </div>
+  </main>
+  <footer>Built by Prathist Gowda Ashwath Narayana · AJO/CJA/AEP Developer · Adobe Certified Expert — AJO &amp; CJA. Synthetic examples only.</footer>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>

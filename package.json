@@ -1,0 +1,10 @@
+{
+  "name": "xdm-ingestion-contract-validator",
+  "version": "0.1.0",
+  "description": "Interactive synthetic validator for Adobe Experience Platform XDM ingestion contracts: schema class, identityMap, timestamp, consent, governance, datastream mapping, AJO readiness, and CJA readiness.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Prathist Gowda Ashwath Narayana",
+  "keywords": ["adobe-experience-platform", "xdm", "identity-resolution", "adobe-journey-optimizer", "customer-journey-analytics", "real-time-cdp", "consent", "data-governance"],
+  "scripts": { "start": "python3 -m http.server 4173", "test": "node --test" }
+}
