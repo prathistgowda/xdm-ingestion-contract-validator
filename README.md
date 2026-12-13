@@ -1,11 +1,31 @@
+![XDM Ingestion Contract Validator](assets/banner.svg)
+
 # XDM Ingestion Contract Validator
+
+[![CI](https://github.com/prathistgowda/xdm-ingestion-contract-validator/actions/workflows/ci.yml/badge.svg)](https://github.com/prathistgowda/xdm-ingestion-contract-validator/actions/workflows/ci.yml)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Open-0ea5e9?style=flat-square)](https://prathistgowda.github.io/xdm-ingestion-contract-validator/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-22c55e?style=flat-square)](LICENSE)
+[![JavaScript](https://img.shields.io/badge/JavaScript-No%20dependencies-f7df1e?style=flat-square&logo=javascript&logoColor=111827)](package.json)
+[![Synthetic](https://img.shields.io/badge/Data-Synthetic%20only-a78bfa?style=flat-square)](#limitations--boundaries)
+
+| Live demo | Repository | Tests | Docs |
+|---|---|---|---|
+| [Open simulator](https://prathistgowda.github.io/xdm-ingestion-contract-validator/) | [GitHub](https://github.com/prathistgowda/xdm-ingestion-contract-validator) | 13 tests · `npm test` | [Architecture](docs/architecture.md) · [Scenarios](docs/scenarios.md) · [Learning notes](docs/learning-notes.md) |
+
+## What it proves
+
+- Schema-class, identityMap, timestamp, eventType, and duplicate `_id` contracts
+- Consent, PII placement, and DULE/governance readiness
+- Type/enum drift, tenant-field typos, unknown fields, and mapping gaps
+- Profile attachment, AJO trigger readiness, and CJA reporting readiness as separate outcomes
+- Field-by-field fixes with JSON paths and normalized payload suggestions
+
+> Synthetic educational model only. No Adobe org, client code, customer data, fake metrics, or claimed production execution.
 
 > The payload parsed. That does not mean the profile attached, AJO triggered, consent held, or CJA counted it once.
 
 An interactive, synthetic validator for Adobe Experience Platform (AEP) XDM ingestion contracts. Paste a synthetic payload or choose a preset, set schema class and ingestion mode, and get a contract score, pass/warn/fail verdict, field-by-field findings with JSON paths, downstream Profile/AJO/CJA impact, a normalized payload suggestion, and an evidence table.
 
-**Live demo:** https://prathistgowda.github.io/xdm-ingestion-contract-validator/  
-**Companions:** [AJO Journey Failure Simulator](https://prathistgowda.github.io/ajo-journey-failure-simulator/) · [Identity Graph Breakpoint Simulator](https://prathistgowda.github.io/identity-graph-breakpoint-simulator/)
 
 ## Contract layers this project teaches
 
@@ -59,6 +79,12 @@ See [docs/architecture.md](docs/architecture.md), [docs/scenarios.md](docs/scena
 ## Limitations / boundaries
 
 Educational synthetic model only. **Not an Adobe official validator**, not connected to AEP, no customer/client data, and no claim to reproduce Adobe schema validation, identity, consent, governance, quarantine, audience, or reporting semantics. Namespace codes, tenant namespace (`_prathistdemo`), taxonomy, stale windows, and scoring are labelled synthetic assumptions. Verify exact XDM field groups, identity namespaces/priorities, consent structure, DULE labels, datastream mapping, dataset/profile enablement, and ingestion diagnostics against current Adobe Experience League documentation for the org/version in use.
+
+## Companion projects
+
+- [AJO Journey Failure Simulator](https://github.com/prathistgowda/ajo-journey-failure-simulator) · [Live demo](https://prathistgowda.github.io/ajo-journey-failure-simulator/)
+- [Identity Graph Breakpoint Simulator](https://github.com/prathistgowda/identity-graph-breakpoint-simulator) · [Live demo](https://prathistgowda.github.io/identity-graph-breakpoint-simulator/)
+- [Portfolio](https://github.com/prathistgowda/prathistgowda.github.io) · [Live site](https://prathistgowda.github.io/)
 
 ## Author
 
