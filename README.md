@@ -91,6 +91,7 @@ Educational synthetic model only. **Not an Adobe official validator**, not conne
 
 - [AJO Journey Failure Simulator](https://github.com/prathistgowda/ajo-journey-failure-simulator) · [Live demo](https://prathistgowda.github.io/ajo-journey-failure-simulator/)
 - [Identity Graph Breakpoint Simulator](https://github.com/prathistgowda/identity-graph-breakpoint-simulator) · [Live demo](https://prathistgowda.github.io/identity-graph-breakpoint-simulator/)
+- [Consent Propagation & Suppression Proof Engine](https://github.com/prathistgowda/consent-propagation-suppression-proof-engine) · [Live demo](https://prathistgowda.github.io/consent-propagation-suppression-proof-engine/)
 - [Portfolio](https://github.com/prathistgowda/prathistgowda.github.io) · [Live site](https://prathistgowda.github.io/)
 - [Project board](https://github.com/users/prathistgowda/projects/1) — flagship status + roadmap
 
