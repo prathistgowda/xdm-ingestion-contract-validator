@@ -15,6 +15,10 @@
 
 ![XDM Ingestion Contract Validator social preview](assets/social-preview.jpg)
 
+## Demo
+
+![XDM Ingestion Contract Validator animated demo: problem, engine checks, verdict and evidence](assets/demo.gif)
+
 ## What it proves
 
 - Schema-class, identityMap, timestamp, eventType, and duplicate `_id` contracts
