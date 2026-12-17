@@ -2,7 +2,7 @@
 
 # XDM Ingestion Contract Validator
 
-**Project context:** Bank project · Started Aug 2024. Patterns from that project work, rebuilt here as a synthetic system — the simulator itself was not used in the project; no client data/official endorsement.
+**Project context:** Financial-services journey work · Aug 2024–Nov 2026. Patterns from that project work, rebuilt here as a synthetic system — the simulator itself was not used in the project; no client data/official endorsement.
 
 [![CI](https://github.com/prathistgowda/xdm-ingestion-contract-validator/actions/workflows/ci.yml/badge.svg)](https://github.com/prathistgowda/xdm-ingestion-contract-validator/actions/workflows/ci.yml)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Open-0ea5e9?style=flat-square)](https://prathistgowda.github.io/xdm-ingestion-contract-validator/)
@@ -105,3 +105,13 @@ Educational synthetic model only. **Not an Adobe official validator**, not conne
 ## License
 
 MIT. Synthetic examples only; no client code or customer data.
+
+
+## Expert decision brief
+
+- **Decision:** Accept, warn, or quarantine — parsing is not attaching.
+- **Failure seam:** Payload parses, but identityMap, timestamp, consent, or DULE drift means profile does not attach, AJO does not trigger, or CJA double-counts.
+- **Proof to demand:** Primary identity in identityMap; eventType/timestamp origin confirmed; dataset profile-enablement checked; consent + DULE labels present; duplicate _id and PII leakage scanned at JSON-path level.
+- **Hold / rollback trigger:** PII leakage, duplicate _id, or missing primary identity. Quarantine the batch — never normalize away consent or identity meaning.
+
+Synthetic, deterministic proof only — verify product behaviour against current Adobe Experience League documentation and sandbox evidence before applying to a live org.
