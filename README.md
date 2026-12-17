@@ -115,3 +115,9 @@ MIT. Synthetic examples only; no client code or customer data.
 - **Hold / rollback trigger:** PII leakage, duplicate _id, or missing primary identity. Quarantine the batch — never normalize away consent or identity meaning.
 
 Synthetic, deterministic proof only — verify product behaviour against current Adobe Experience League documentation and sandbox evidence before applying to a live org.
+
+## Resume skill mapping
+
+XDM field groups, datasets, batch/streaming ingestion, Web SDK/datastreams, DULE/consent governance, and Query Service-style validation — the resume's ingestion and profile-attachment work, modelled synthetically.
+
+No client name or client data is published here; examples are synthetic and labelled.
