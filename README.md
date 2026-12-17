@@ -2,7 +2,7 @@
 
 # XDM Ingestion Contract Validator
 
-**Project context:** Financial-services journey work · Aug 2024–Nov 2026. Patterns from that project work, rebuilt here as a synthetic system — the simulator itself was not used in the project; no client data/official endorsement.
+**Project context:** Credit One Bank · Aug 2024–Nov 2026. Company named as project context only. Patterns from that project work, rebuilt here as a synthetic system — the simulator itself was not used in the project; no client data/official endorsement.
 
 [![CI](https://github.com/prathistgowda/xdm-ingestion-contract-validator/actions/workflows/ci.yml/badge.svg)](https://github.com/prathistgowda/xdm-ingestion-contract-validator/actions/workflows/ci.yml)
 [![Live Demo](https://img.shields.io/badge/Live%20Demo-Open-0ea5e9?style=flat-square)](https://prathistgowda.github.io/xdm-ingestion-contract-validator/)
@@ -120,4 +120,4 @@ Synthetic, deterministic proof only — verify product behaviour against current
 
 XDM field groups, datasets, batch/streaming ingestion, Web SDK/datastreams, DULE/consent governance, and Query Service-style validation — the resume's ingestion and profile-attachment work, modelled synthetically.
 
-No client name or client data is published here; examples are synthetic and labelled.
+Credit One Bank is named as project context only; no client data is published here, examples are synthetic and labelled.
